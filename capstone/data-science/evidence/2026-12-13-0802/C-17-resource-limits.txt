@@ -1,0 +1,7 @@
+Control:  C-17 web and db have CPU and memory limits
+Run at:   2026-12-13 08:02:46 UTC on inet4031
+Expected: both lines show cpu= and memory= values
+Status:   PASS
+---- output ----
+web: cpu=500m memory=256Mi
+db: cpu=500m memory=512Mi

@@ -1,0 +1,6 @@
+Control:  C-20 No default-deny NetworkPolicy; only db is protected (accepted risk R-06)
+Run at:   2026-12-13 08:02:51 UTC on inet4031
+Expected: ACCEPTED while only db-clients exists; PASS once a default-deny policy is added
+Status:   ACCEPTED
+---- output ----
+networkpolicy.networking.k8s.io/db-clients

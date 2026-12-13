@@ -1,0 +1,8 @@
+Control:  C-13 master requires the three Deploy gate checks (protect-master ruleset)
+Run at:   2026-12-13 08:02:44 UTC on inet4031
+Expected: 3 required checks listed
+Status:   PASS
+---- output ----
+tofu fmt and validate
+render the Prometheus chart
+security scan

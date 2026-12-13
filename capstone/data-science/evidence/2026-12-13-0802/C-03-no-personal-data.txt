@@ -1,0 +1,6 @@
+Control:  C-03 Analysis data contains no emails or phone numbers (synthetic only)
+Run at:   2026-12-13 08:02:22 UTC on inet4031
+Expected: 0 matching lines
+Status:   PASS
+---- output ----
+lines with an email or phone pattern: 0

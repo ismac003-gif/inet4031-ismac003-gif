@@ -1,0 +1,39 @@
+{
+  "rows": 11649,
+  "full_weeks": 16,
+  "first_week_incidents": 591,
+  "last_week_incidents": 781,
+  "trend_slope_per_week": 13.03,
+  "trend_growth_percent_per_week": 1.93,
+  "trend_p_value": "< 0.0001",
+  "mannwhitney_p_value": "< 0.0001",
+  "busiest_category": "scanners and handhelds",
+  "busiest_share_percent": 29.9,
+  "slowest_category": "network",
+  "slowest_median_hours": 12.27,
+  "slowest_p90_hours": 54.21,
+  "staffing": [
+    {
+      "case": "today",
+      "peak_hour": "08:00",
+      "incidents_in_peak_hour": 11.0,
+      "avg_incidents_per_hour_07_17": 9.2,
+      "avg_handling_minutes": 22.0,
+      "utilization": 0.75,
+      "agents_needed_peak_hour": 5.36,
+      "agents_needed_peak_rounded_up": 6,
+      "agents_needed_avg_business_hour": 4.5
+    },
+    {
+      "case": "plus_20_percent",
+      "peak_hour": "08:00",
+      "incidents_in_peak_hour": 13.1,
+      "avg_incidents_per_hour_07_17": 11.0,
+      "avg_handling_minutes": 22.0,
+      "utilization": 0.75,
+      "agents_needed_peak_hour": 6.43,
+      "agents_needed_peak_rounded_up": 7,
+      "agents_needed_avg_business_hour": 5.4
+    }
+  ]
+}

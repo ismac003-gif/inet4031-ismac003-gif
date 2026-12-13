@@ -1,0 +1,8 @@
+Control:  C-01 Dataset regenerates byte-for-byte from seed 4031
+Run at:   2026-12-13 08:02:18 UTC on inet4031
+Expected: both sha256 values identical
+Status:   PASS
+---- output ----
+wrote 11649 rows to /tmp/tmp.GPyvHyPH3E/regen.csv (seed 4031)
+972ce56dcb3ca961485aef846a48ae38a8df83315cc994d6c185f6ba2bce34d6  /home/idiris/inet4031-ismac003-gif/capstone/data-science/data/generated.csv
+972ce56dcb3ca961485aef846a48ae38a8df83315cc994d6c185f6ba2bce34d6  /tmp/tmp.GPyvHyPH3E/regen.csv

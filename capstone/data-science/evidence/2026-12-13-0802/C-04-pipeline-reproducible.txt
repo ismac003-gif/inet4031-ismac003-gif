@@ -1,0 +1,7 @@
+Control:  C-04 The three analysis CSVs and staffing.csv regenerate identically from one command
+Run at:   2026-12-13 08:02:38 UTC on inet4031
+Expected: no differences
+Status:   PASS
+---- output ----
+Wrote 3 CSVs, 3 PNGs, stats.txt, staffing.csv and summary.json to /tmp/tmp.GPyvHyPH3E/out/
+files that differ from the committed copies: none

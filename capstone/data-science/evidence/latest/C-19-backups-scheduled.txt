@@ -1,0 +1,7 @@
+Control:  C-19 Database backups and the pull-based deploy run on a schedule
+Run at:   2026-12-13 08:02:47 UTC on inet4031
+Expected: crontab has a backup and a deploy line
+Status:   PASS
+---- output ----
+*/2 * * * * /home/idiris/inet4031-ismac003-gif/week-7/deploy.sh >> /home/idiris/deploy.log 2>&1
+*/5 * * * * /home/idiris/inet4031-ismac003-gif/week-9/backup.sh >> /home/idiris/backup.log 2>&1
