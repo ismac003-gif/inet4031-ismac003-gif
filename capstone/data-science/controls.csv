@@ -1,0 +1,21 @@
+id,area,control,test,expected,status,evidence
+C-01,Data,Dataset regenerates byte-for-byte from the committed seed,Regenerate with seed 4031 and compare sha256 with data/generated.csv,Identical hashes,Pass,evidence/latest/C-01-dataset-reproducible.txt
+C-02,Data,Dataset meets criterion 1 (10000+ rows; 90+ days; category on every row; resolution time on every closed row),Run data_quality.py,Exit code 0,Pass,evidence/latest/C-02-data-quality.txt
+C-03,Data / privacy,Analysis data contains no personal data (synthetic only),Search generated.csv for email and phone patterns,0 matches,Pass,evidence/latest/C-03-no-personal-data.txt
+C-04,Analysis,The three analysis CSVs and staffing.csv are reproducible from one command,Rerun analyze.py and compare with committed CSVs,No differences,Pass,evidence/latest/C-04-pipeline-reproducible.txt
+C-05,Analysis,Three charts exist with a title and labeled axes with units,List PNGs and count style() calls in analyze.py,3 PNGs and 3 labeled charts,Pass,evidence/latest/C-05-charts-labeled.txt
+C-06,Analysis,The growth claim is backed by a statistical test,Read the regression p-value from summary.json,p < 0.05,Pass,evidence/latest/C-06-statistical-check.txt
+C-07,Reporting,report.md is two pages or less and ends in a staffing recommendation,Count words and find the Recommendation section,<= 900 words and section present,Pass,evidence/latest/C-07-report-for-dana.txt
+C-08,Data / integrity,The analysis never writes to the live database,Search the scripts for kubectl; psql or write SQL,No matches,Pass,evidence/latest/C-08-analysis-read-only.txt
+C-09,Repository,No .env; tfvars; tfstate or database dump is tracked in git,git ls-files filtered for those names,No matches,Pass,evidence/latest/C-09-no-secret-files.txt
+C-10,Repository,No token or private key pattern in tracked files,git grep for GitHub token; AWS key and private key patterns,0 matches,Pass,evidence/latest/C-10-no-token-patterns.txt
+C-11,Supply chain,Python packages and tool versions are recorded for rebuilds,Check requirements.txt and TOOL-VERSIONS.txt are not empty,Both present,Pass,evidence/latest/C-11-versions-recorded.txt
+C-12,Supply chain,Analysis runs in its own virtualenv and not system pip,Print sys.prefix of the venv python,~/data-science-venv,Pass,evidence/latest/C-12-isolated-env.txt
+C-13,Change control,master requires the three Deploy gate checks,gh api rules for master,3 required checks,Pass,evidence/latest/C-13-master-protected.txt
+C-14,Change control,Every change to master arrives through a merged pull request,Last 5 first-parent commits on origin/master,5 of 5 are PR merges,Pass,evidence/latest/C-14-changes-via-pr.txt
+C-15,Platform,statustracker web answers /health,curl the web Service,{"status":"ok"},Pass,evidence/latest/C-15-app-healthy.txt
+C-16,Kubernetes workload,web runs as non-root (UID 10001) with privilege escalation off,Read securityContext from the web Deployment,runAsUser 10001 and allowPrivilegeEscalation false,Pass,evidence/latest/C-16-web-non-root.txt
+C-17,Kubernetes workload,web and db have CPU and memory limits,Read resources.limits from both Deployments,Both have cpu and memory,Pass,evidence/latest/C-17-resource-limits.txt
+C-18,Network,Only web and db-exporter can reach the database,Read the db-clients NetworkPolicy,Selects db and allows web,Pass,evidence/latest/C-18-db-network-policy.txt
+C-19,Process / recovery,Database backups and the pull-based deploy run on a schedule,crontab -l filtered for backup and deploy,Both lines present,Pass,evidence/latest/C-19-backups-scheduled.txt
+C-20,Network,Default-deny NetworkPolicy for every namespace,List NetworkPolicies,Only db-clients exists today,Accepted Risk (R-06),evidence/latest/C-20-default-deny.txt
