@@ -1,0 +1,2 @@
+passed: 19  accepted risk: 1  failed: 0
+duration: 43 seconds (target: under 300)

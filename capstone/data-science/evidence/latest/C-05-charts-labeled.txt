@@ -1,0 +1,9 @@
+Control:  C-05 Three PNG charts exist, each drawn with a title and both axis labels with units
+Run at:   2026-12-13 08:02:39 UTC on inet4031
+Expected: 3 PNGs and 3 style() calls
+Status:   PASS
+---- output ----
+/home/idiris/inet4031-ismac003-gif/capstone/data-science/output/chart_busiest_categories.png
+/home/idiris/inet4031-ismac003-gif/capstone/data-science/output/chart_resolution_distribution.png
+/home/idiris/inet4031-ismac003-gif/capstone/data-science/output/chart_weekly_volume.png
+style(ax, title, xlabel, ylabel) calls in analyze.py: 3

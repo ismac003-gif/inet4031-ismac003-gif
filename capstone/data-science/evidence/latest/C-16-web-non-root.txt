@@ -1,0 +1,6 @@
+Control:  C-16 web container runs as non-root UID 10001 with privilege escalation off
+Run at:   2026-12-13 08:02:46 UTC on inet4031
+Expected: runAsUser=10001 and allowPrivilegeEscalation=false
+Status:   PASS
+---- output ----
+pod runAsUser=10001 container runAsUser= allowPrivilegeEscalation=false

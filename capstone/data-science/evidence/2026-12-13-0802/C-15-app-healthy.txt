@@ -1,0 +1,6 @@
+Control:  C-15 statustracker web answers /health
+Run at:   2026-12-13 08:02:45 UTC on inet4031
+Expected: {"status":"ok"}
+Status:   PASS
+---- output ----
+{"status":"ok"}

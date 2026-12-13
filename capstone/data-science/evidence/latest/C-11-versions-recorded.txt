@@ -1,0 +1,8 @@
+Control:  C-11 Python packages and tool versions are recorded for rebuilds
+Run at:   2026-12-13 08:02:40 UTC on inet4031
+Expected: both files exist and are not empty
+Status:   PASS
+---- output ----
+ 32 /home/idiris/inet4031-ismac003-gif/capstone/data-science/requirements.txt
+  7 /home/idiris/inet4031-ismac003-gif/capstone/data-science/TOOL-VERSIONS.txt
+ 39 total

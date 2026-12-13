@@ -1,0 +1,6 @@
+Control:  C-18 Only web and db-exporter may reach the database (db-clients NetworkPolicy)
+Run at:   2026-12-13 08:02:47 UTC on inet4031
+Expected: policy selects db and allows web
+Status:   PASS
+---- output ----
+podSelector=db allowed=web db-exporter

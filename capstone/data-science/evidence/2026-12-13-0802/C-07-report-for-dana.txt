@@ -1,0 +1,8 @@
+Control:  C-07 report.md is two pages or less and ends in a staffing recommendation
+Run at:   2026-12-13 08:02:40 UTC on inet4031
+Expected: <= 900 words and a Recommendation section
+Status:   PASS
+---- output ----
+words: 654
+## Recommendation
+Hire or reassign **one additional agent (seven in total) before the quarterly business review**, scheduled on **weekdays from 07:00 to 11:00**, when incidents peak. Train that agent first on **scanners and handhelds and the dispatch app**, which together are over half of all incidents. Separately, ask the Platform Team to look at why **network incidents** stay open so long, because more agents will not shorten time spent waiting on other teams.

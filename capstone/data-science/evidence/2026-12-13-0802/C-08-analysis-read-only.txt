@@ -1,0 +1,6 @@
+Control:  C-08 The analysis never writes to the live database (it works on its own CSV)
+Run at:   2026-12-13 08:02:40 UTC on inet4031
+Expected: no kubectl, psql or write SQL in the scripts
+Status:   PASS
+---- output ----
+no matches

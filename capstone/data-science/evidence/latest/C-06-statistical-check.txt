@@ -1,0 +1,12 @@
+Control:  C-06 Growth trend is backed by a regression with p < 0.05
+Run at:   2026-12-13 08:02:40 UTC on inet4031
+Expected: trend_p_value below 0.05
+Status:   PASS
+---- output ----
+Trend test: linear regression of weekly incident count on week number
+  weeks: 16, slope: 13.03 incidents/week, r^2: 0.932, p-value: < 0.0001
+  In plain English: incidents grew by about 13 per week (about 1.9% of an average week), and a p-value this small means the growth is very unlikely to be chance.
+
+Comparison: Mann-Whitney U test, 'logins and access' vs 'network' resolution hours
+  medians: 1.49 h vs 12.27 h, U = 152874, p-value: < 0.0001
+  In plain English: network incidents really do stay open far longer than logins and access incidents; the gap is not an accident of the sample.

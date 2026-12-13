@@ -1,0 +1,6 @@
+Control:  C-12 Analysis runs from its own virtualenv, not system pip
+Run at:   2026-12-13 08:02:41 UTC on inet4031
+Expected: sys.prefix is ~/data-science-venv
+Status:   PASS
+---- output ----
+/home/idiris/data-science-venv

@@ -1,0 +1,21 @@
+id,control,status,evidence
+C-01,"Dataset regenerates byte-for-byte from seed 4031",PASS,evidence/2026-12-13-0802/C-01-dataset-reproducible.txt
+C-02,"Dataset has 10000+ rows over 90+ days with a category on every row and a resolution time on every closed row",PASS,evidence/2026-12-13-0802/C-02-data-quality.txt
+C-03,"Analysis data contains no emails or phone numbers (synthetic only)",PASS,evidence/2026-12-13-0802/C-03-no-personal-data.txt
+C-04,"The three analysis CSVs and staffing.csv regenerate identically from one command",PASS,evidence/2026-12-13-0802/C-04-pipeline-reproducible.txt
+C-05,"Three PNG charts exist, each drawn with a title and both axis labels with units",PASS,evidence/2026-12-13-0802/C-05-charts-labeled.txt
+C-06,"Growth trend is backed by a regression with p < 0.05",PASS,evidence/2026-12-13-0802/C-06-statistical-check.txt
+C-07,"report.md is two pages or less and ends in a staffing recommendation",PASS,evidence/2026-12-13-0802/C-07-report-for-dana.txt
+C-08,"The analysis never writes to the live database (it works on its own CSV)",PASS,evidence/2026-12-13-0802/C-08-analysis-read-only.txt
+C-09,"No .env, tfvars, tfstate or database dump is tracked in git",PASS,evidence/2026-12-13-0802/C-09-no-secret-files.txt
+C-10,"No GitHub token, cloud key or private key pattern in tracked files",PASS,evidence/2026-12-13-0802/C-10-no-token-patterns.txt
+C-11,"Python packages and tool versions are recorded for rebuilds",PASS,evidence/2026-12-13-0802/C-11-versions-recorded.txt
+C-12,"Analysis runs from its own virtualenv, not system pip",PASS,evidence/2026-12-13-0802/C-12-isolated-env.txt
+C-13,"master requires the three Deploy gate checks (protect-master ruleset)",PASS,evidence/2026-12-13-0802/C-13-master-protected.txt
+C-14,"Every recent change to master arrived through a merged pull request",PASS,evidence/2026-12-13-0802/C-14-changes-via-pr.txt
+C-15,"statustracker web answers /health",PASS,evidence/2026-12-13-0802/C-15-app-healthy.txt
+C-16,"web container runs as non-root UID 10001 with privilege escalation off",PASS,evidence/2026-12-13-0802/C-16-web-non-root.txt
+C-17,"web and db have CPU and memory limits",PASS,evidence/2026-12-13-0802/C-17-resource-limits.txt
+C-18,"Only web and db-exporter may reach the database (db-clients NetworkPolicy)",PASS,evidence/2026-12-13-0802/C-18-db-network-policy.txt
+C-19,"Database backups and the pull-based deploy run on a schedule",PASS,evidence/2026-12-13-0802/C-19-backups-scheduled.txt
+C-20,"No default-deny NetworkPolicy; only db is protected (accepted risk R-06)",ACCEPTED,evidence/2026-12-13-0802/C-20-default-deny.txt

@@ -1,0 +1,36 @@
+== Environment checkpoint Sun Dec 13 08:02:10 AM UTC 2026 ==
+--- git
+dd8d71b feat: data science pipeline, controls, risk register, evidence script, docs
+ M capstone/data-science/REBUILD-GAPS.md
+?? capstone/data-science/evidence/2026-12-13-0802/
+--- web /health
+{"status":"ok"}
+
+--- nodes
+NAME       STATUS   ROLES           AGE   VERSION
+inet4031   Ready    control-plane   47d   v1.36.5+k3s1
+--- pods
+NAMESPACE     NAME                                             READY   STATUS      RESTARTS       AGE
+default       db-68dc786d-xmk4s                                1/1     Running     2 (20m ago)    28d
+default       db-exporter-5bd684db7b-wc99d                     1/1     Running     3 (20m ago)    35d
+default       web-7b876d4578-f9n7h                             1/1     Running     6 (13m ago)    28d
+kube-system   coredns-7cfb7bc9c7-vmh8x                         1/1     Running     11 (20m ago)   47d
+kube-system   helm-install-traefik-5k7fs                       0/1     Completed   3 (47d ago)    47d
+kube-system   helm-install-traefik-crd-6gfzl                   0/1     Completed   0              47d
+kube-system   local-path-provisioner-77b9867795-lkxnm          1/1     Running     7 (20m ago)    47d
+kube-system   metrics-server-6dc596dfb8-pr96q                  1/1     Running     13 (13m ago)   47d
+kube-system   svclb-traefik-af6d6f05-zh94j                     2/2     Running     14 (20m ago)   47d
+kube-system   traefik-7c8544f77-fn87c                          1/1     Running     12 (20m ago)   47d
+monitoring    prometheus-kube-state-metrics-86f6b846bf-hkrlh   1/1     Running     9 (13m ago)    47d
+monitoring    prometheus-prometheus-node-exporter-zgvlp        1/1     Running     11 (13m ago)   47d
+monitoring    prometheus-server-6944b769c9-qj96h               2/2     Running     16 (12m ago)   47d
+--- deploy log
+2026-12-13 07:58:03 up to date at 552189b
+2026-12-13 08:00:05 up to date at 552189b
+2026-12-13 08:02:05 up to date at 552189b
+--- disk and memory
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        25G   13G   11G  56% /
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       1.8Gi       242Mi        23Mi       1.5Gi       1.5Gi
+Swap:             0B          0B          0B
